@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".NomesTimesActivity">
+
+    <TextView
+        android:id="@+id/tvNosNome"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="24dp"
+        android:layout_marginTop="32dp"
+        android:text="Time 1:"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/tvElesNome"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="68dp"
+        android:text="Time 2:"
+        app:layout_constraintStart_toStartOf="@+id/tvNosNome"
+        app:layout_constraintTop_toBottomOf="@+id/tvNosNome" />
+
+    <EditText
+        android:id="@+id/etNos"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:ems="10"
+        android:inputType="text"
+        app:layout_constraintBottom_toBottomOf="@+id/tvNosNome"
+        app:layout_constraintStart_toEndOf="@+id/tvNosNome"
+        app:layout_constraintTop_toTopOf="@+id/tvNosNome" />
+
+    <EditText
+        android:id="@+id/etEles"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:ems="10"
+        android:inputType="text"
+        app:layout_constraintBottom_toBottomOf="@+id/tvElesNome"
+        app:layout_constraintStart_toEndOf="@+id/tvElesNome"
+        app:layout_constraintTop_toTopOf="@+id/tvElesNome" />
+
+    <Button
+        android:id="@+id/btConfirmarNomes"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="80dp"
+        android:text="Confirmar"
+        app:layout_constraintEnd_toEndOf="@+id/etEles"
+        app:layout_constraintStart_toStartOf="@+id/etEles"
+        app:layout_constraintTop_toBottomOf="@+id/etEles" />
+</androidx.constraintlayout.widget.ConstraintLayout>

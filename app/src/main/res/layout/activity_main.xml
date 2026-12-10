@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <Button
+        android:id="@+id/btHistorico"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="50dp"
+        android:text="Historico"
+        app:layout_constraintEnd_toEndOf="@+id/btMaisTresNos"
+        app:layout_constraintStart_toStartOf="@+id/btMaisTresNos"
+        app:layout_constraintTop_toBottomOf="@+id/btMaisTresNos" />
+
+    <Button
+        android:id="@+id/btMaisTresNos"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="30dp"
+        android:text="+3 (Truco)"
+        app:layout_constraintEnd_toEndOf="@+id/btMaisUmNos"
+        app:layout_constraintStart_toStartOf="@+id/btMaisUmNos"
+        app:layout_constraintTop_toBottomOf="@+id/btMaisUmNos" />
+
+    <TextView
+        android:id="@+id/tvNosValor"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:text="0"
+        app:layout_constraintEnd_toEndOf="@+id/tvNos"
+        app:layout_constraintHorizontal_bias="0.517"
+        app:layout_constraintStart_toStartOf="@+id/tvNos"
+        app:layout_constraintTop_toBottomOf="@+id/tvNos" />
+
+    <TextView
+        android:id="@+id/tvElesValor"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:text="0"
+        app:layout_constraintEnd_toEndOf="@+id/tvEles"
+        app:layout_constraintHorizontal_bias="0.464"
+        app:layout_constraintStart_toStartOf="@+id/tvEles"
+        app:layout_constraintTop_toBottomOf="@+id/tvEles" />
+
+    <TextView
+        android:id="@+id/tvNos"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="100dp"
+        android:layout_marginTop="28dp"
+        android:text="Nós:"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/tvEles"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="28dp"
+        android:layout_marginEnd="100dp"
+        android:text="Eles:"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <Button
+        android:id="@+id/btMaisUmNos"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:text="+1"
+        app:layout_constraintEnd_toEndOf="@+id/tvNosValor"
+        app:layout_constraintStart_toStartOf="@+id/tvNosValor"
+        app:layout_constraintTop_toBottomOf="@+id/tvNosValor" />
+
+    <Button
+        android:id="@+id/btMaisUmEles"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:text="+1"
+        app:layout_constraintEnd_toEndOf="@+id/tvElesValor"
+        app:layout_constraintStart_toStartOf="@+id/tvElesValor"
+        app:layout_constraintTop_toBottomOf="@+id/tvElesValor" />
+
+    <Button
+        android:id="@+id/btMaisTresEles"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="30dp"
+        android:text="+3 (Truco)"
+        app:layout_constraintEnd_toEndOf="@+id/btMaisUmEles"
+        app:layout_constraintStart_toStartOf="@+id/btMaisUmEles"
+        app:layout_constraintTop_toBottomOf="@+id/btMaisUmEles" />
+
+    <Button
+        android:id="@+id/btNomesTimes"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="50dp"
+        android:text="Nome dos Times"
+        app:layout_constraintEnd_toEndOf="@+id/btMaisTresEles"
+        app:layout_constraintStart_toStartOf="@+id/btMaisTresEles"
+        app:layout_constraintTop_toBottomOf="@+id/btMaisTresEles" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
